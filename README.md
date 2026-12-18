@@ -26,11 +26,18 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Svelte](https://img.shields.io/badge/SVELTE-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![Flutter](https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Vite](https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 *"You'll lose a 100% of the shot you didn't make"*
 
@@ -44,6 +51,9 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </details>
 
@@ -53,20 +63,24 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 
 ![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vue.js](https://img.shields.io/badge/VUE.JS-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Svelte](https://img.shields.io/badge/SVELTE-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
 ![Flutter](https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Tailwind](https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Web Components](https://img.shields.io/badge/WEB_COMPONENTS-29B6F6?style=for-the-badge)
 
 </details>
 
 <details>
-<summary><b><i>Backend Frameworks</i></b></summary>
+<summary><b><i>Backend, APIs & Authentication</i></b></summary>
 <br>
 
 ![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![JWT](https://img.shields.io/badge/JSON_WEB_TOKENS-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-3B82F6?style=for-the-badge)
+![Serverless](https://img.shields.io/badge/VERCEL_SERVERLESS-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </details>
 
@@ -74,9 +88,10 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 <summary><b><i>Machine Learning & AI</i></b></summary>
 <br>
 
-![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MEDIAPIPE_TASKS_VISION-3B82F6?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/GOOGLE_GEMINI-4285F4?style=for-the-badge)
+![Python](https://img.shields.io/badge/PYTHON_DATA_PROCESSING-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Canvas](https://img.shields.io/badge/HTML5_CANVAS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 </details>
 
@@ -86,16 +101,21 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/SUPABASE-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 </details>
 
 <details>
-<summary><b><i>Deployment & Cloud Services</i></b></summary>
+<summary><b><i>Deployment, Cloud & Integrations</i></b></summary>
 <br>
 
 ![Vercel](https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Supabase](https://img.shields.io/badge/SUPABASE-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/CLOUDINARY-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+![Aiven](https://img.shields.io/badge/AIVEN-FFE100?style=for-the-badge)
+![Midtrans](https://img.shields.io/badge/MIDTRANS-3B82F6?style=for-the-badge)
+![GitHub Pages](https://img.shields.io/badge/GITHUB_PAGES-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </details>
 
@@ -106,6 +126,11 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Webpack](https://img.shields.io/badge/WEBPACK-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+![npm](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Composer](https://img.shields.io/badge/COMPOSER-8856A7?style=for-the-badge&logo=composer&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLINT-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![PHPUnit](https://img.shields.io/badge/PHPUNIT-8892BF?style=for-the-badge)
 
 </details>
 
@@ -115,8 +140,11 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 
 | Project | Stack | Status |
 |:--|:--|:--:|
-| [**Vivilia Blog App**](https://github.com/aras-SIGMA/Vivilia-Blog-App_mobileApp-) — Full-stack blog management system with JWT auth and article CRUD | Flutter · Node.js · Express | `live` |
-| [**Picflow**](https://github.com/aras-SIGMA/Picflow) — Image/photo-flow web project | JavaScript | `live` |
+| [**Dinely**](https://github.com/aras-SIGMA/Dinely) — Menu digital multi-tenant UMKM via subdomain dinamis + payment langganan | Svelte 5 · TypeScript · Vite · Tailwind 4 · Supabase · Midtrans · Cloudinary · Gemini | `live` |
+| [**PicFlow Mobile**](https://github.com/aras-SIGMA/Picflow_MobileApp) — Android app untuk ekosistem PicFlow dengan Riverpod & JWT di Keystore | Flutter · Dart · Riverpod · Express · Supabase · Cloudinary | `wip` |
+| [**Kamy**](https://github.com/aras-SIGMA/Kamy) — Buku harian kosakata: Flutter client + Laravel API, streak & protect quota | Flutter · Dart · Laravel · PHP · SQLite | `wip` |
+| [**PicFlow**](https://github.com/aras-SIGMA/Picflow) — Kurasi fotografi resolusi tinggi, EXIF, kritik 4 pilar & SSE | Next.js 16 · React 19 · Express 5 · Supabase · Cloudinary · exifr · Zod | `live` |
+| [**Portofolio Stefano v2**](https://github.com/aras-SIGMA/Portofolio-stefano-2) — Personal portfolio site | React 19 · TypeScript · Vite · Tailwind 4 · Framer Motion · GSAP | `live` |
 
 ---
 
