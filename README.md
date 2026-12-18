@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:3B82F6,100:60A5FA&height=130&section=header" width="100%" />
+
 # Stefano Hari · ras.dev
 
 SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data Analysis**
@@ -10,15 +12,23 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 [![Email](https://img.shields.io/badge/Email-Contact-3B82F6?style=flat-square&logo=gmail)]()
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-3B82F6?style=flat-square&logo=googlechrome)](http://portofolio-stefano-two.vercel.app/)
 
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=17&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Full-Stack+Web+Developer;AI+Engineering+in+Progress;Data+Analysis+Enthusiast;Always+Learning" alt="Roles" />
+
 ![Views](https://komarev.com/ghpvc/?username=aras-SIGMA&label=views&color=3B82F6&style=flat-square)
 
-### Always learn
+![Always Learning](https://img.shields.io/badge/ALWAYS_LEARNING-3B82F6?style=for-the-badge&labelColor=1E40AF)
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:3B82F6,100:93C5FD&height=4&section=header" width="100%" />
+</div>
 
-## Tech Stacks:
+<div align="center">
+
+![Tech Stacks](https://img.shields.io/badge/%E2%9A%A1_TECH_STACKS-3B82F6?style=for-the-badge&labelColor=1E40AF)
+
+</div>
 
 <div align="center">
 
@@ -44,7 +54,7 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 </div>
 
 <details>
-<summary><b><i>Programming Languages</i></b></summary>
+<summary><b><i>💠 Programming Languages</i></b></summary>
 <br>
 
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -58,7 +68,7 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 </details>
 
 <details>
-<summary><b><i>Frontend & Mobile Frameworks</i></b></summary>
+<summary><b><i>💠 Frontend & Mobile Frameworks</i></b></summary>
 <br>
 
 ![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -67,12 +77,12 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 ![Flutter](https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Web Components](https://img.shields.io/badge/WEB_COMPONENTS-29B6F6?style=for-the-badge)
+![Web Components](https://img.shields.io/badge/WEB_COMPONENTS-3B82F6?style=for-the-badge)
 
 </details>
 
 <details>
-<summary><b><i>Backend, APIs & Authentication</i></b></summary>
+<summary><b><i>💠 Backend, APIs & Authentication</i></b></summary>
 <br>
 
 ![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -85,7 +95,7 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 </details>
 
 <details>
-<summary><b><i>Machine Learning & AI</i></b></summary>
+<summary><b><i>💠 Machine Learning & AI</i></b></summary>
 <br>
 
 ![MediaPipe](https://img.shields.io/badge/MEDIAPIPE_TASKS_VISION-3B82F6?style=for-the-badge)
@@ -96,7 +106,7 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 </details>
 
 <details>
-<summary><b><i>Databases & ORMs</i></b></summary>
+<summary><b><i>💠 Databases & ORMs</i></b></summary>
 <br>
 
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -107,7 +117,7 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 </details>
 
 <details>
-<summary><b><i>Deployment, Cloud & Integrations</i></b></summary>
+<summary><b><i>💠 Deployment, Cloud & Integrations</i></b></summary>
 <br>
 
 ![Vercel](https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -120,7 +130,7 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 </details>
 
 <details>
-<summary><b><i>Development Tools</i></b></summary>
+<summary><b><i>💠 Development Tools</i></b></summary>
 <br>
 
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -134,21 +144,33 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 
 </details>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:3B82F6,100:93C5FD&height=4&section=header" width="100%" />
+</div>
 
-## 📁 Projects
+<div align="center">
+
+![Projects](https://img.shields.io/badge/%F0%9F%93%81_PROJECTS-3B82F6?style=for-the-badge&labelColor=1E40AF)
+
+</div>
 
 | Project | Stack | Status |
 |:--|:--|:--:|
-| [**Dinely**](https://github.com/aras-SIGMA/Dinely) — Menu digital multi-tenant UMKM via subdomain dinamis + payment langganan | Svelte 5 · TypeScript · Vite · Tailwind 4 · Supabase · Midtrans · Cloudinary · Gemini | `live` |
-| [**PicFlow Mobile**](https://github.com/aras-SIGMA/Picflow_MobileApp) — Android app untuk ekosistem PicFlow dengan Riverpod & JWT di Keystore | Flutter · Dart · Riverpod · Express · Supabase · Cloudinary | `wip` |
-| [**Kamy**](https://github.com/aras-SIGMA/Kamy) — Buku harian kosakata: Flutter client + Laravel API, streak & protect quota | Flutter · Dart · Laravel · PHP · SQLite | `wip` |
-| [**PicFlow**](https://github.com/aras-SIGMA/Picflow) — Kurasi fotografi resolusi tinggi, EXIF, kritik 4 pilar & SSE | Next.js 16 · React 19 · Express 5 · Supabase · Cloudinary · exifr · Zod | `live` |
-| [**Portofolio Stefano v2**](https://github.com/aras-SIGMA/Portofolio-stefano-2) — Personal portfolio site | React 19 · TypeScript · Vite · Tailwind 4 · Framer Motion · GSAP | `live` |
+| [**Dinely**](https://github.com/aras-SIGMA/Dinely) — Menu digital multi-tenant UMKM via subdomain dinamis + payment langganan | Svelte 5 · TypeScript · Vite · Tailwind 4 · Supabase · Midtrans · Cloudinary · Gemini | ![live](https://img.shields.io/badge/LIVE-3B82F6?style=flat-square) |
+| [**PicFlow Mobile**](https://github.com/aras-SIGMA/Picflow_MobileApp) — Android app untuk ekosistem PicFlow dengan Riverpod & JWT di Keystore | Flutter · Dart · Riverpod · Express · Supabase · Cloudinary | ![wip](https://img.shields.io/badge/WIP-1D4ED8?style=flat-square) |
+| [**Kamy**](https://github.com/aras-SIGMA/Kamy) — Buku harian kosakata: Flutter client + Laravel API, streak & protect quota | Flutter · Dart · Laravel · PHP · SQLite | ![wip](https://img.shields.io/badge/WIP-1D4ED8?style=flat-square) |
+| [**PicFlow**](https://github.com/aras-SIGMA/Picflow) — Kurasi fotografi resolusi tinggi, EXIF, kritik 4 pilar & SSE | Next.js 16 · React 19 · Express 5 · Supabase · Cloudinary · exifr · Zod | ![live](https://img.shields.io/badge/LIVE-3B82F6?style=flat-square) |
+| [**Portofolio Stefano v2**](https://github.com/aras-SIGMA/Portofolio-stefano-2) — Personal portfolio site | React 19 · TypeScript · Vite · Tailwind 4 · Framer Motion · GSAP | ![live](https://img.shields.io/badge/LIVE-3B82F6?style=flat-square) |
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:3B82F6,100:93C5FD&height=4&section=header" width="100%" />
+</div>
 
-## 📊 GitHub
+<div align="center">
+
+![GitHub](https://img.shields.io/badge/%F0%9F%93%8A_GITHUB-3B82F6?style=for-the-badge&labelColor=1E40AF)
+
+</div>
 
 <div align="center">
 
@@ -163,8 +185,10 @@ SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data A
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:3B82F6,100:1E3A8A&height=110&section=footer" width="100%" />
+</div>
 
 <div align="center">
-  <sub>aras-SIGMA · 2026</sub>
+  <sub>🔹 aras-SIGMA · 2026 🔹</sub>
 </div>
