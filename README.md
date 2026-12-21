@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:3B82F6,100:60A5FA&height=130&section=header" width="100%" />
 
-# Stefano Hari · ras.dev
+# Stefano · Rass.Dev
 
 SMK student building across **Full-Stack Web**, **AI Engineering**, and **Data Analysis**
 
